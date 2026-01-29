@@ -18,17 +18,17 @@ const App: React.FC = () => {
     { id: DashboardTab.ACTORS, label: 'Stakeholders & Actors', icon: Users },
     { id: DashboardTab.RECOVERY, label: 'Recovery & Risk', icon: ShieldAlert },
     { id: DashboardTab.MARKET, label: 'Market Landscape', icon: Landmark },
-    { id: DashboardTab.REVOLUT, label: 'Entity View', icon: Zap },
+    { id: DashboardTab.REVOLUT, label: 'Revolut', icon: Zap },
   ];
 
   const getBreadcrumb = () => {
     switch(activeTab) {
-      case DashboardTab.OVERVIEW: return "Step 1 — Initial Data Audit";
-      case DashboardTab.MORTGAGE_CHECKS: return "Step 2 — Mortgage Lifecycle (Core View)";
-      case DashboardTab.ACTORS: return "Step 4 — Actors & Responsibilities";
-      case DashboardTab.RECOVERY: return "Step 5 — Recovery & Risk Analytics";
-      case DashboardTab.MARKET: return "Step 6 — Banking Landscape (Market View)";
-      case DashboardTab.REVOLUT: return "Entity Spotlight — Digital Challenger";
+      case DashboardTab.OVERVIEW: return "Initial Data Audit";
+      case DashboardTab.MORTGAGE_CHECKS: return "Mortgage Lifecycle (Core View)";
+      case DashboardTab.ACTORS: return "Actors & Responsibilities";
+      case DashboardTab.RECOVERY: return "Recovery & Risk Analytics";
+      case DashboardTab.MARKET: return "Banking Landscape (Market View)";
+      case DashboardTab.REVOLUT: return "Revolut Spotlight — Digital Challenger";
       default: return "";
     }
   };
@@ -66,8 +66,14 @@ const App: React.FC = () => {
             <div className="bg-white p-1.5 rounded-lg">
               <Layout className="w-6 h-6 text-indigo-900" />
             </div>
-            <div>
-              <h1 className="text-lg font-bold leading-none">Banking Intelligence</h1>
+            <div className="flex flex-col">
+              <div className="flex items-center gap-3">
+                <h1 className="text-lg font-bold leading-none tracking-tight">Banking Intelligence</h1>
+                <div className="h-4 w-px bg-indigo-500/50 hidden sm:block" />
+                <span className="text-[10px] font-semibold bg-gradient-to-r from-amber-200 to-yellow-400 bg-clip-text text-transparent italic tracking-wider uppercase hidden sm:block">
+                  created by Ankit Bhatt
+                </span>
+              </div>
               <span className="text-xs text-indigo-200">EU-France–India Mortgage Ecosystem</span>
             </div>
           </div>
@@ -120,7 +126,7 @@ const App: React.FC = () => {
           <div className="flex items-center gap-3 bg-blue-50 border border-blue-100 p-3 rounded-lg">
             <Info className="w-5 h-5 text-blue-500 flex-shrink-0" />
             <p className="text-xs text-blue-700 leading-tight">
-              <strong>Context:</strong> {activeTab === DashboardTab.REVOLUT ? 'This view focuses on a specific neobank challenger as part of the market disruption study.' : 'This intelligence view aggregates institutional data and regulatory frameworks.'}
+              <strong>Context:</strong> {activeTab === DashboardTab.REVOLUT ? 'This view focuses on Revolut as a specific neobank challenger as part of the market disruption study.' : 'This intelligence view aggregates institutional data and regulatory frameworks.'}
             </p>
           </div>
         </div>
