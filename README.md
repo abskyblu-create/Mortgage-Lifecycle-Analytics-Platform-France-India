@@ -1,4 +1,8 @@
-# Banking & Mortgage Lifecycle System (EU_France_India)
+                                                                                            # Banking & Mortgage Lifecycle System (EU_France_India)
+
+**Dashboard is LIVE**  
+
+**https://mortgage-lifecycle-analytics-platform-france-india-65fa9b.gitlab.io/**
 
 This project models and analyzes banking structures and mortgage lending practices across the European Union, France, and India using a structured SQLite database, SQL governance logic, and dashboard-based analytics.
 
