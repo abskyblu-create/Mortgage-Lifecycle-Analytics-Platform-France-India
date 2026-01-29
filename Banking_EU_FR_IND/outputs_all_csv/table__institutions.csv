@@ -1,0 +1,29 @@
+institution_id,name,home_country_jurisdiction_id,type_id,ownership,has_mortgage,notes
+1,BNP Paribas,2,1,Private,1,Major French universal bank
+2,Crédit Agricole,2,2,Cooperative/Mutual,1,Major French banking group with cooperative roots
+3,Groupe BPCE,2,2,Cooperative/Mutual,1,Group including Banque Populaire & Caisse d’Epargne networks
+4,Société Générale,2,1,Private,1,Major French universal bank
+5,La Banque Postale,2,3,Public/State-linked,1,French retail bank with public service roots
+6,State Bank of India (SBI),3,1,Public,1,Largest Indian public sector bank
+7,HDFC Bank,3,1,Private,1,Largest Indian private sector bank (by market cap in recent years)
+8,ICICI Bank,3,1,Private,1,Major Indian private sector bank
+9,Axis Bank,3,1,Private,1,Major Indian private sector bank
+10,Kotak Mahindra Bank,3,1,Private,1,Major Indian private sector bank
+21,Revolut Bank UAB,19,5,Private,0,"EU bank entity; established in Lithuania, licensed by ECB; mortgages announced for France (roadmap)."
+24,N26 Bank GmbH,23,5,Private,0,German digital-only bank; EU passporting; no core mortgage product
+27,Wise Europe SA/NV,26,15,Public (Wise PLC group),0,EU entity: authorised payment institution supervised by National Bank of Belgium; EEA passporting.
+30,Qonto (Olinda SAS),2,15,Private,0,French payment institution supervised by ACPR (Banque de France).
+35,Airtel Payments Bank Limited,3,23,Private,0,RBI-licensed payments bank
+36,India Post Payments Bank (IPPB),3,23,Public,0,100% Government of India-owned payments bank under Department of Posts
+37,Paytm Payments Bank,3,23,Private,0,Payments bank; RBI imposed restrictions from 2024 due to supervisory concerns
+63,Razorpay,3,15,Private,0,Indian payments fintech (payment gateway/collections stack). Not a bank; operates in RBI-regulated payments ecosystem.
+64,LIC Housing Finance Ltd,3,7,Public/State-linked,1,Major Indian housing finance company; focused on retail mortgages
+66,PNB Housing Finance Ltd,3,7,Public/State-linked,1,Large housing finance company; active in retail home loans and recovery
+71,Bajaj Housing Finance Ltd,3,7,Private,1,Large private housing finance company; strong retail mortgage and LAP portfolio
+75,Crédit Logement,2,45,Private (bank-owned consortium model),0,Major French mortgage guarantee (surety) provider used by banks; debt collection/recovery included in guarantee model.
+76,CAFPI,2,46,Private,0,Major French mortgage broker (courtier) connecting borrowers to multiple banks; negotiates mortgage rates.
+77,Nykredit Realkredit,36,47,Private/Mutual-group,1,Danish specialised mortgage credit institution; cornerstone of Danish covered-bond mortgage model.
+78,Realkredit Danmark,36,47,Private,1,Danish specialised mortgage credit institution.
+79,Nordea Kredit,36,47,Private,1,Danish specialised mortgage credit institution.
+80,Jyske Realkredit,36,47,Private,1,Danish specialised mortgage credit institution.
+81,DLR Kredit,36,47,Private/Cooperative-linked,1,Danish specialised mortgage credit institution (commonly listed in sector overviews).

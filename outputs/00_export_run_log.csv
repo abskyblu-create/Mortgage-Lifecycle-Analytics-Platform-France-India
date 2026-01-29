@@ -1,0 +1,2 @@
+run_at,db_path,out_dir,mortgage_checks_rows,institutions_rows,comparison_points_rows,phase_counts_rows,missing_evidence_rows
+2026-01-27T23:56:52,C:\Users\Ankit\yt_finance\project_1\Banking_EU_FR_IND\banking_eu_fr_ind.db,C:\Users\Ankit\yt_finance\project_1\outputs,142,28,309,18,0

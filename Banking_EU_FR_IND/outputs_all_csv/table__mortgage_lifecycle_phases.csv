@@ -1,0 +1,7 @@
+phase_id,phase_order,phase_name,description
+1,1,Onboarding & Documentation,"KYC/AML, credit bureau checks, income/employment verification, eligibility screening"
+2,2,Pre-Sanction Verification,"Field verification, site visits, reference checks, pre-sanction report, fraud red flags"
+3,3,Credit Approval & Legal Due Diligence,"Credit appraisal, valuations, legal opinion, title/registry checks, conditions precedent"
+4,4,Disbursement & Security Perfection,"Agreement execution, disbursement control, security creation, registrations/filings (e.g., CERSAI), insurance"
+5,5,Post-Disbursement Monitoring,"End-use monitoring, follow-ups, visits if needed, early warning signals, customer servicing"
+6,6,"Delinquency, Recovery & Closure","DPD management, collections, legal enforcement, settlement/auction, write-off/closure"

@@ -1,0 +1,10 @@
+actor_id,actor_name,actor_type,jurisdiction_id,notes
+1,Bank (Lender),Bank,2,"Originates loan, underwrites, services, collections"
+2,Notaire,Legal,2,Central actor in deed signing and funds release in FR
+3,Land Registry (Service de publicité foncière),Registry,2,Lien registration/perfection
+4,Court (Judicial),Legal,2,Judicial dependency for enforcement actions
+5,Bailiff (Commissaire de justice),Legal,2,Enforcement actions (service/collection/eviction steps)
+6,Banque de France,Regulator,2,Incident files / usury publications / ecosystem role
+7,ACPR,Regulator,2,Prudential supervision
+8,HCSF,Regulator,2,Macroprudential rules (DSTI/maturity constraints)
+9,Mortgage Broker (Courtier),Intermediary,2,Intermediary channel (document pack + sourcing)

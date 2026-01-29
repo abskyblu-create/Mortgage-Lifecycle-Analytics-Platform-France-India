@@ -1,0 +1,178 @@
+jurisdiction,phase_order,phase_name,check_order,check_name,check_category,is_mandatory
+India,1,Onboarding & Documentation,1,KYC (Identity + Address) verification,KYC/AML,1
+India,1,Onboarding & Documentation,2,AML / Sanctions / PEP screening,KYC/AML,1
+India,1,Onboarding & Documentation,3,Credit bureau check (CIBIL/Experian/Equifax/CRIF),Credit,1
+India,1,Onboarding & Documentation,4,Income proof collection,Income,1
+India,1,Onboarding & Documentation,5,Employment / Business verification (basic),Income,1
+India,1,Onboarding & Documentation,6,Bank statement analysis (repayment behavior & obligations),Credit,1
+India,1,Onboarding & Documentation,7,Existing loan obligation check (DTI/FOIR estimation),Credit,1
+India,1,Onboarding & Documentation,8,Applicant profile & eligibility assessment,Credit,1
+India,1,Onboarding & Documentation,9,Document authenticity / consistency checks,Fraud,1
+India,1,Onboarding & Documentation,10,Consent capture for bureau & processing,Compliance,1
+India,1,Onboarding & Documentation,11,Co-applicant/Guarantor identification (if applicable),KYC/AML,0
+India,1,Onboarding & Documentation,12,Initial property details capture (basic),Property,0
+India,2,Pre-Sanction Verification,1,Residence verification (field visit),Verification,1
+India,2,Pre-Sanction Verification,2,Office / workplace verification (for salaried),Verification,0
+India,2,Pre-Sanction Verification,3,Business verification (for self-employed),Verification,0
+India,2,Pre-Sanction Verification,4,Neighbour / local reference checks,Verification,0
+India,2,Pre-Sanction Verification,5,Property site visit (pre-sanction),Property,1
+India,2,Pre-Sanction Verification,6,Property mapping / address validation,Property,0
+India,2,Pre-Sanction Verification,7,Builder / seller profile check (basic),Property,0
+India,2,Pre-Sanction Verification,8,Fraud red-flag screening (field findings),Fraud,1
+India,2,Pre-Sanction Verification,9,Pre-sanction report (PSR) preparation,Process,1
+India,2,Pre-Sanction Verification,10,Policy exception identification (if any),Credit,0
+India,2,Pre-Sanction Verification,11,Tele-verification / welcome call (pre-sanction),Verification,0
+India,2,Pre-Sanction Verification,12,Re-validation of documents (random/sample checks),Fraud,0
+India,3,Credit Approval & Legal Due Diligence,1,Credit appraisal & risk grading,Credit,1
+India,3,Credit Approval & Legal Due Diligence,2,Loan file creation & document indexing,Process,1
+India,3,Credit Approval & Legal Due Diligence,3,Technical valuation (property inspection by engineer),Property,1
+India,3,Credit Approval & Legal Due Diligence,4,Market valuation / price reasonableness check,Property,1
+India,3,Credit Approval & Legal Due Diligence,5,Legal title search & legal opinion,Legal,1
+India,3,Credit Approval & Legal Due Diligence,6,Encumbrance / registry checks (Sub-Registrar / EC),Legal,1
+India,3,Credit Approval & Legal Due Diligence,7,KYC/credit discrepancies resolution,Fraud,1
+India,3,Credit Approval & Legal Due Diligence,8,Guarantor / co-applicant evaluation (if required),Credit,0
+India,3,Credit Approval & Legal Due Diligence,9,Final eligibility & sanction amount confirmation,Credit,1
+India,3,Credit Approval & Legal Due Diligence,10,Approval authority / delegation of powers (DoP) compliance,Compliance,1
+India,3,Credit Approval & Legal Due Diligence,11,Sanction letter preparation (with conditions precedent),Process,1
+India,3,Credit Approval & Legal Due Diligence,12,Negative list / internal delinquency check,Credit,0
+India,3,Credit Approval & Legal Due Diligence,13,Insurance requirements finalisation (property/life if applicable),Process,0
+India,3,Credit Approval & Legal Due Diligence,14,Documentation gap closure (additional/supporting docs),Process,1
+India,4,Disbursement & Security Perfection,1,Conditions Precedent (CP) compliance check before disbursement,Compliance,1
+India,4,Disbursement & Security Perfection,2,Loan agreement execution & documentation (signatures/stamping),Legal,1
+India,4,Disbursement & Security Perfection,3,Security creation (mortgage/charge) documentation,Legal,1
+India,4,Disbursement & Security Perfection,4,Disbursement instruction & payee validation,Process,1
+India,4,Disbursement & Security Perfection,5,Disbursement mode control (direct to party / tranche-based),Process,1
+India,4,Disbursement & Security Perfection,6,Property insurance / life insurance activation (as applicable),Process,0
+India,4,Disbursement & Security Perfection,7,CERSAI registration / charge filing (secured interest),Registry,1
+India,4,Disbursement & Security Perfection,8,Final property documents collection & safe custody entry,Process,1
+India,4,Disbursement & Security Perfection,9,Standing instructions / NACH / ECS setup for EMI,Servicing,1
+India,4,Disbursement & Security Perfection,10,Post-disbursement welcome communication & terms confirmation,Servicing,0
+India,4,Disbursement & Security Perfection,11,Construction-stage monitoring setup (for under-construction loans),Monitoring,0
+India,4,Disbursement & Security Perfection,12,Record updates in core systems (loan account creation),Process,1
+India,5,Post-Disbursement Monitoring,1,EMI monitoring & bounce tracking,Monitoring,1
+India,5,Post-Disbursement Monitoring,2,End-use / fund utilisation verification (where applicable),Monitoring,0
+India,5,Post-Disbursement Monitoring,3,Construction progress verification (for tranche loans),Monitoring,0
+India,5,Post-Disbursement Monitoring,4,Physical visits / follow-up calls (risk-based),Monitoring,0
+India,5,Post-Disbursement Monitoring,5,No diversion of funds / anomaly detection,Fraud,0
+India,5,Post-Disbursement Monitoring,6,Early Warning Signals (EWS) monitoring,Monitoring,1
+India,5,Post-Disbursement Monitoring,7,Periodic credit bureau refresh (where policy allows),Credit,0
+India,5,Post-Disbursement Monitoring,8,Insurance renewal / policy continuity checks,Process,0
+India,5,Post-Disbursement Monitoring,9,"Customer communication & servicing (statements, requests)",Servicing,1
+India,5,Post-Disbursement Monitoring,10,Account review & monitoring report preparation,Process,0
+India,5,Post-Disbursement Monitoring,11,Hardship identification & early forbearance offer,Servicing,0
+India,5,Post-Disbursement Monitoring,12,Portfolio controls (sampling / audit checks),Compliance,0
+India,6,"Delinquency, Recovery & Closure",1,Delinquency identification & DPD classification,Collections,1
+India,6,"Delinquency, Recovery & Closure",2,"Soft collections (calls, reminders, digital nudges)",Collections,1
+India,6,"Delinquency, Recovery & Closure",3,Field collections / follow-up visit (risk-based),Collections,0
+India,6,"Delinquency, Recovery & Closure",4,Late fee / penal interest application (as per policy),Compliance,0
+India,6,"Delinquency, Recovery & Closure",5,Hardship assessment & restructuring / forbearance decision,Servicing,0
+India,6,"Delinquency, Recovery & Closure",6,NPA classification (90+ DPD) & provisioning trigger,Compliance,1
+India,6,"Delinquency, Recovery & Closure",7,Legal notice issuance (pre-enforcement),Legal,1
+India,6,"Delinquency, Recovery & Closure",8,SARFAESI action initiation (secured enforcement),Legal,1
+India,6,"Delinquency, Recovery & Closure",9,Asset possession & valuation (if enforced),Legal,0
+India,6,"Delinquency, Recovery & Closure",10,Auction / sale process (as applicable),Legal,0
+India,6,"Delinquency, Recovery & Closure",11,One-Time Settlement (OTS) / negotiated settlement,Recovery,0
+India,6,"Delinquency, Recovery & Closure",12,Recovery proceeds appropriation & accounting,Process,1
+India,6,"Delinquency, Recovery & Closure",13,Write-off / technical write-off (if applicable),Compliance,0
+India,6,"Delinquency, Recovery & Closure",14,Account closure & security release (post recovery),Legal,1
+India,6,"Delinquency, Recovery & Closure",15,Post-recovery reporting & regulatory disclosures,Compliance,1
+EU,1,Onboarding & Documentation,1,Customer identification & verification (KYC),KYC/AML,1
+EU,1,Onboarding & Documentation,2,AML / sanctions screening,KYC/AML,1
+EU,1,Onboarding & Documentation,3,Affordability assessment (income + expenses + obligations),Credit,1
+EU,1,Onboarding & Documentation,4,Creditworthiness / credit history checks (where applicable),Credit,1
+EU,1,Onboarding & Documentation,5,Pre-contractual disclosures & information pack,Compliance,1
+EU,1,Onboarding & Documentation,6,Customer consent for data processing (GDPR basis),Compliance,1
+France,1,Onboarding & Documentation,1,Identity & address verification (KYC),KYC/AML,1
+France,1,Onboarding & Documentation,2,Income documentation (payslips / tax / bank statements),Income,1
+France,1,Onboarding & Documentation,3,Debt/obligations assessment and DSTI estimate,Credit,1
+France,1,Onboarding & Documentation,4,Credit incident / payment incident checks (where applicable),Credit,0
+France,1,Onboarding & Documentation,5,Customer information & disclosure acknowledgement,Compliance,1
+France,1,Onboarding & Documentation,6,Data privacy notice & consent/lawful basis logging,Compliance,1
+EU,1,Onboarding & Documentation,2,AML / sanctions / PEP screening,KYC/AML,1
+EU,1,Onboarding & Documentation,4,Creditworthiness assessment (history/registries where applicable),Credit,1
+EU,1,Onboarding & Documentation,5,Pre-contractual information pack (ESIS/standard disclosures),Compliance,1
+EU,1,Onboarding & Documentation,6,Data processing basis logged (GDPR) + privacy notice delivered,Compliance,1
+France,1,Onboarding & Documentation,1,KYC (ID + address) + AML screening,KYC/AML,1
+France,1,Onboarding & Documentation,2,Income proof & stability (payslips/tax/bank statements),Income,1
+France,1,Onboarding & Documentation,3,Debt ratio (DSTI) estimate & rule check,Credit,1
+France,1,Onboarding & Documentation,4,Insurance approach captured (borrower insurance intent),Process,0
+France,1,Onboarding & Documentation,5,Broker channel disclosure (if through intermediary),Compliance,0
+France,1,Onboarding & Documentation,6,Usury cap check (taux d’usure compatibility),Compliance,1
+EU,2,Pre-Sanction Verification,1,Document verification & consistency checks,Fraud,1
+EU,2,Pre-Sanction Verification,2,Source-of-funds / source-of-income reasonableness,KYC/AML,1
+EU,2,Pre-Sanction Verification,3,Property information capture (basic) & eligibility gating,Property,1
+EU,2,Pre-Sanction Verification,4,"Operational risk checks (identity, impersonation, doc fraud)",Fraud,1
+France,2,Pre-Sanction Verification,1,Completeness check of borrower file (dossier),Process,1
+France,2,Pre-Sanction Verification,2,Affordability stress check (rate/expense sensitivity),Credit,1
+France,2,Pre-Sanction Verification,3,Broker file validation (if broker channel),Process,0
+France,2,Pre-Sanction Verification,4,Anti-fraud controls (identity/doc anomalies),Fraud,1
+EU,3,Credit Approval & Legal Due Diligence,1,Formal creditworthiness decision (ability-to-repay),Credit,1
+EU,3,Credit Approval & Legal Due Diligence,2,Property valuation (independent or policy-compliant),Property,1
+EU,3,Credit Approval & Legal Due Diligence,3,APR / total cost calculation validated,Compliance,1
+EU,3,Credit Approval & Legal Due Diligence,4,Decision governance (approver authority + audit trail),Compliance,1
+EU,3,Credit Approval & Legal Due Diligence,5,"Offer documentation prepared (terms, conditions, disclosures)",Process,1
+France,3,Credit Approval & Legal Due Diligence,1,HCSF compliance check (DSTI + maturity),Compliance,1
+France,3,Credit Approval & Legal Due Diligence,2,Property valuation (policy compliant),Property,1
+France,3,Credit Approval & Legal Due Diligence,3,Security choice: guarantee (caution) vs mortgage charge,Legal,1
+France,3,Credit Approval & Legal Due Diligence,4,Usury cap (taux d’usure) final check on full cost,Compliance,1
+France,3,Credit Approval & Legal Due Diligence,5,Offer pack prepared (offre de prêt) incl. mandatory information,Process,1
+France,3,Credit Approval & Legal Due Diligence,6,Mandatory reflection period controls prepared (10 days),Compliance,1
+EU,4,Disbursement & Security Perfection,1,Contract execution & record retention,Legal,1
+EU,4,Disbursement & Security Perfection,2,Security registration/perfection (country registry),Registry,1
+EU,4,Disbursement & Security Perfection,3,Disbursement controls & payee validation,Process,1
+EU,4,Disbursement & Security Perfection,4,Insurance activation (as required by lender/program),Process,0
+France,4,Disbursement & Security Perfection,1,Offer acceptance after reflection period (>=10 days),Compliance,1
+France,4,Disbursement & Security Perfection,2,Notary coordination for purchase deed and fund release,Process,1
+France,4,Disbursement & Security Perfection,3,Security implementation: guarantee/caution or mortgage registration,Legal,1
+France,4,Disbursement & Security Perfection,4,Final disbursement to notary/seller and accounting posting,Process,1
+France,4,Disbursement & Security Perfection,5,Borrower insurance effective (date aligned with disbursement),Process,0
+EU,5,Post-Disbursement Monitoring,1,Repayment monitoring + early warning indicators,Monitoring,1
+EU,5,Post-Disbursement Monitoring,2,"Customer servicing & conduct controls (complaints, support)",Servicing,1
+EU,5,Post-Disbursement Monitoring,3,Periodic portfolio reviews (risk + concentration),Monitoring,0
+France,5,Post-Disbursement Monitoring,1,EMI monitoring & incident detection,Monitoring,1
+France,5,Post-Disbursement Monitoring,2,Early engagement / hardship handling (forbearance options),Servicing,0
+France,5,Post-Disbursement Monitoring,3,Insurance continuity checks (if lender requires),Process,0
+EU,6,"Delinquency, Recovery & Closure",1,Arrears classification and collections workflow,Collections,1
+EU,6,"Delinquency, Recovery & Closure",2,Forbearance assessment before enforcement,Servicing,0
+EU,6,"Delinquency, Recovery & Closure",3,Legal enforcement (country court/secured process),Legal,0
+EU,6,"Delinquency, Recovery & Closure",4,Closure / release of security post-recovery,Legal,1
+France,6,"Delinquency, Recovery & Closure",1,Arrears detection + soft collections,Collections,1
+France,6,"Delinquency, Recovery & Closure",2,Rescheduling/forbearance decision (if eligible),Servicing,0
+France,6,"Delinquency, Recovery & Closure",3,Legal escalation (notices/court as applicable),Legal,0
+France,6,"Delinquency, Recovery & Closure",4,Security enforcement / recovery proceeds handling,Recovery,0
+France,6,"Delinquency, Recovery & Closure",5,Closure + security release (mainlevée / guarantee closure),Legal,1
+France,1,Onboarding & Documentation,1,KYC identity + address verification + AML/PEP screening,KYC/AML,1
+France,1,Onboarding & Documentation,2,"Household composition capture (co-borrower, dependents)",Underwriting,1
+France,1,Onboarding & Documentation,3,Marital property regime (régime matrimonial) recorded,Legal,0
+France,1,Onboarding & Documentation,4,Income proof & stability (CDI/CDD/freelance) validated,Income,1
+France,1,Onboarding & Documentation,5,Bank statements behaviour review (3–6 months),Credit,1
+France,1,Onboarding & Documentation,6,Usury cap compatibility check (taux d’usure),Compliance,1
+France,2,Pre-Sanction Verification,1,HCSF DSTI check (≤ 35%),Compliance,1
+France,2,Pre-Sanction Verification,2,"HCSF maturity check (≤ 25 years, with defined exceptions)",Compliance,1
+France,2,Pre-Sanction Verification,3,Stress-test repayment capacity (rate / expense sensitivity),Credit,1
+France,2,Pre-Sanction Verification,4,Employment stability scoring (CDI/CDD/freelance continuity),Underwriting,1
+France,2,Pre-Sanction Verification,5,Banque de France incident file checks (FICP/FCC flags),Credit,0
+France,3,Credit Approval & Legal Due Diligence,1,Loan committee / delegated authority approval logged,Governance,1
+France,3,Credit Approval & Legal Due Diligence,2,Offre de prêt prepared (regulated offer pack),Compliance,1
+France,3,Credit Approval & Legal Due Diligence,3,10-day reflection period control (délai de réflexion),Compliance,1
+France,3,Credit Approval & Legal Due Diligence,4,Property title / encumbrance checks (notary/legal path),Legal,1
+France,3,Credit Approval & Legal Due Diligence,5,Urban planning / zoning compliance checks,Legal,0
+France,3,Credit Approval & Legal Due Diligence,6,"Mandatory diagnostics captured (e.g., DPE energy)",Property,0
+France,4,Disbursement & Security Perfection,1,Notary coordination: deed signing + funds call schedule,Process,1
+France,4,Disbursement & Security Perfection,2,Security choice recorded (guarantee/caution vs mortgage charge),Legal,1
+France,4,Disbursement & Security Perfection,3,Lien registration/perfection completed (registry/notary),Registry,1
+France,4,Disbursement & Security Perfection,4,Disbursement execution controlled (release to notary/seller),Process,1
+France,4,Disbursement & Security Perfection,5,Borrower insurance effective (assurance emprunteur) aligned,Servicing,0
+France,5,Post-Disbursement Monitoring,1,Payment regularity monitoring + early warning triggers,Monitoring,1
+France,5,Post-Disbursement Monitoring,2,Insurance validity monitoring (borrower + property),Servicing,0
+France,5,Post-Disbursement Monitoring,3,"Life event tracking (job loss, divorce) for risk review",Monitoring,0
+France,5,Post-Disbursement Monitoring,4,Restructuring preference (pre-contentious) documented,Collections,0
+France,6,"Delinquency, Recovery & Closure",1,Delinquency staging (30/60-90/90+ DPD) recorded,Collections,1
+France,6,"Delinquency, Recovery & Closure",2,Formal notice (mise en demeure) issued & logged,Legal,1
+France,6,"Delinquency, Recovery & Closure",3,Borrower mediation / support rights tracked,Servicing,0
+France,6,"Delinquency, Recovery & Closure",4,Banque de France incident reporting considerations (FICP etc.),Compliance,0
+France,6,"Delinquency, Recovery & Closure",5,Judicial dependency marker (court process required for enforcement),Legal,0
+France,6,"Delinquency, Recovery & Closure",6,Bailiff (huissier/commissaire de justice) action tracking,Legal,0
+France,6,"Delinquency, Recovery & Closure",7,Seasonal enforcement friction marker (trêve hivernale),Legal,0
+France,6,"Delinquency, Recovery & Closure",8,Resolution path captured (restructure/grace/settlement/foreclosure),Recovery,1
+France,6,"Delinquency, Recovery & Closure",9,Security release / closure hygiene (mainlevée / guarantee closure),Legal,1

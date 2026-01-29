@@ -1,0 +1,13 @@
+type_id,name,notes
+1,Universal Bank,Full-service retail and corporate bank
+2,Cooperative Bank,Member-owned banking institutions
+3,Savings Bank,Retail-focused deposit banks
+4,Mortgage Specialist,Institutions focused primarily on home loans
+5,Neobank,Digital-only licensed banks
+6,Fintech Lender,Technology-driven credit providers
+7,NBFC/HFC,Indian non-bank and housing finance companies
+15,Payments Fintech,Payment institution / money transfer fintech (not a bank)
+23,Payments Bank,RBI-licensed payments bank (limited banking model)
+45,Mortgage Guarantor,"Specialist providing mortgage/loan guarantees (surety), not a bank"
+46,Mortgage Broker,Intermediary arranging mortgages with banks/lenders
+47,Mortgage Credit Institution,"Specialised mortgage bank/institution (common in some EU countries, e.g., Denmark)"

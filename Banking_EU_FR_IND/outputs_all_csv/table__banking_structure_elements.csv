@@ -1,0 +1,13 @@
+element_id,jurisdiction_id,category,name,description,implications
+1,1,Supervision Model,Banking Union,Single Supervisory Mechanism and Single Resolution Mechanism for significant banks,Centralised supervision for large banks; harmonised prudential rules
+2,1,Bank Types,Universal Banks and Cooperative Banks,EU banking landscape dominated by universal banks with strong cooperative sector,Large balance sheets; mortgages are core retail products
+3,2,Licensing,ACPR Banking License,Banks and lenders must be licensed and supervised by ACPR,Strict entry requirements; strong consumer protection
+4,2,Distribution Model,Branch + Broker Hybrid,Mortgage distribution via branches and independent brokers,Brokers play a significant role in mortgage origination
+5,3,Bank Types,"Public, Private, RRBs, Cooperative Banks",Highly diversified banking structure with strong public sector presence,Government ownership influences credit and recovery practices
+6,3,Non-Bank Lenders,NBFCs and Housing Finance Companies (HFCs),Large role of non-bank lenders in housing finance,Higher risk tolerance; faster recovery tools available
+7,1,Supervision Model,Banking Union,Single Supervisory Mechanism and Single Resolution Mechanism for significant banks,Centralised supervision for large banks; harmonised prudential rules
+8,1,Bank Types,Universal Banks and Cooperative Banks,EU banking landscape dominated by universal banks with strong cooperative sector,Large balance sheets; mortgages are core retail products
+9,2,Licensing,ACPR Banking License,Banks and lenders must be licensed and supervised by ACPR,Strict entry requirements; strong consumer protection
+10,2,Distribution Model,Branch + Broker Hybrid,Mortgage distribution via branches and independent brokers,Brokers play a significant role in mortgage origination
+11,3,Bank Types,"Public, Private, RRBs, Cooperative Banks",Highly diversified banking structure with strong public sector presence,Government ownership influences credit and recovery practices
+12,3,Non-Bank Lenders,NBFCs and Housing Finance Companies (HFCs),Large role of non-bank lenders in housing finance,Higher risk tolerance; faster recovery tools available

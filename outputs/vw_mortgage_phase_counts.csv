@@ -1,0 +1,19 @@
+jurisdiction,phase_order,phase_name,checks_count,mandatory_count
+EU,1,Onboarding & Documentation,10,10
+EU,2,Pre-Sanction Verification,4,4
+EU,3,Credit Approval & Legal Due Diligence,5,5
+EU,4,Disbursement & Security Perfection,4,3
+EU,5,Post-Disbursement Monitoring,3,2
+EU,6,"Delinquency, Recovery & Closure",4,2
+France,1,Onboarding & Documentation,12,9
+France,2,Pre-Sanction Verification,4,3
+France,3,Credit Approval & Legal Due Diligence,6,6
+France,4,Disbursement & Security Perfection,5,4
+France,5,Post-Disbursement Monitoring,3,1
+France,6,"Delinquency, Recovery & Closure",5,2
+India,1,Onboarding & Documentation,12,10
+India,2,Pre-Sanction Verification,12,4
+India,3,Credit Approval & Legal Due Diligence,14,11
+India,4,Disbursement & Security Perfection,12,9
+India,5,Post-Disbursement Monitoring,12,3
+India,6,"Delinquency, Recovery & Closure",15,8

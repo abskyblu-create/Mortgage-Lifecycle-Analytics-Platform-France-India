@@ -1,0 +1,23 @@
+criteria_id,jurisdiction_id,metric,typical_range_or_policy,verification_methods,notes
+1,2,DSTI (Debt service-to-income),≤ 35% (macroprudential constraint; includes borrower insurance),"Payslips, tax notice (avis d’imposition), bank statements, obligations summary",Key affordability gate in France
+2,2,Maturity / Tenor,≤ 25 years (with defined exceptions),Amortization schedule review,Policy cap affects eligibility
+3,2,Employment stability,CDI preferred; CDD/freelance requires stronger evidence,Contract type + history + bank statements,Stability impacts approval
+4,2,Down payment (apport),Commonly expected; varies by case,Savings proof + bank statements,Lower risk with apport
+5,2,Incident indicators (FICP/FCC awareness),Flags influence risk assessment,Bank incident checks where applicable,Used as risk signal
+6,3,FOIR/DTI (Fixed obligation to income),Typically 40–60% depending on income band and lender policy,Income docs + obligations + bureau report,Core affordability metric in India
+7,3,Credit bureau score (CIBIL/Experian etc.),Score + history thresholds vary by lender,Bureau pull + tradeline review,Strong determinant for approval/pricing
+8,3,LTV (Loan-to-value),Often capped by policy (varies by loan amount & property type),Valuation report + property docs,Controls collateral risk
+9,3,Income verification,Salaried: payslips + Form 16; Self-employed: ITR + GST (if applicable),Employer verification / ITR validation / bank statements,Stability + income quality
+10,3,Property due diligence,"Title chain, encumbrance, legal opinion",Legal report + valuation + registry checks,Critical to enforceability
+11,3,KYC/AML,CKYC / KYC standards (risk-based),ID/address + AML screening as applicable,Onboarding compliance baseline
+12,2,DSTI (Debt service-to-income),≤ 35% (macroprudential constraint; includes borrower insurance),"Payslips, tax notice (avis d’imposition), bank statements, obligations summary",Key affordability gate in France
+13,2,Maturity / Tenor,≤ 25 years (with defined exceptions),Amortization schedule review,Policy cap affects eligibility
+14,2,Employment stability,CDI preferred; CDD/freelance requires stronger evidence,Contract type + history + bank statements,Stability impacts approval
+15,2,Down payment (apport),Commonly expected; varies by case,Savings proof + bank statements,Lower risk with apport
+16,2,Incident indicators (FICP/FCC awareness),Flags influence risk assessment,Bank incident checks where applicable,Used as risk signal
+17,3,FOIR/DTI (Fixed obligation to income),Typically 40–60% depending on income band and lender policy,Income docs + obligations + bureau report,Core affordability metric in India
+18,3,Credit bureau score (CIBIL/Experian etc.),Score + history thresholds vary by lender,Bureau pull + tradeline review,Strong determinant for approval/pricing
+19,3,LTV (Loan-to-value),Often capped by policy (varies by loan amount & property type),Valuation report + property docs,Controls collateral risk
+20,3,Income verification,Salaried: payslips + Form 16; Self-employed: ITR + GST (if applicable),Employer verification / ITR validation / bank statements,Stability + income quality
+21,3,Property due diligence,"Title chain, encumbrance, legal opinion",Legal report + valuation + registry checks,Critical to enforceability
+22,3,KYC/AML,CKYC / KYC standards (risk-based),ID/address + AML screening as applicable,Onboarding compliance baseline

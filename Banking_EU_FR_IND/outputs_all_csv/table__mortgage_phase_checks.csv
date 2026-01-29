@@ -1,0 +1,178 @@
+check_id,phase_id,jurisdiction_id,check_order,check_name,check_category,required_evidence,is_mandatory,notes
+1,1,3,1,KYC (Identity + Address) verification,KYC/AML,"PAN, Aadhaar/Passport/Driving License, photo, address proof",1,Basic onboarding KYC
+2,1,3,2,AML / Sanctions / PEP screening,KYC/AML,Screening evidence / system logs / declaration,1,As per AML policy
+3,1,3,3,Credit bureau check (CIBIL/Experian/Equifax/CRIF),Credit,"Bureau report(s), score, enquiry history",1,Used for eligibility and risk grading
+4,1,3,4,Income proof collection,Income,"Salary slips/Form 16/ITR, bank statements (typically 6–12 months)",1,Salaried vs self-employed document set differs
+5,1,3,5,Employment / Business verification (basic),Income,"Employer confirmation / ID card / business proofs (GST, invoices) if applicable",1,Initial verification before field checks
+6,1,3,6,Bank statement analysis (repayment behavior & obligations),Credit,Account statements; EMI history; bounce/return markers; existing loans,1,Helps assess stability and hidden obligations
+7,1,3,7,Existing loan obligation check (DTI/FOIR estimation),Credit,Obligation summary from bureau + bank statements,1,Compute FOIR/DTI as per policy
+8,1,3,8,Applicant profile & eligibility assessment,Credit,"Age, tenure fitment, income eligibility worksheet, program eligibility",1,Pre-check before processing fees/sanction steps
+9,1,3,9,Document authenticity / consistency checks,Fraud,Cross-check names/DOB/address; mismatch log; verification notes,1,Catch discrepancies early
+10,1,3,10,Consent capture for bureau & processing,Compliance,Signed consent form / digital consent record,1,Mandatory for bureau pulls and processing
+11,1,3,11,Co-applicant/Guarantor identification (if applicable),KYC/AML,KYC docs + relationship proof; consent,0,Case-dependent
+12,1,3,12,Initial property details capture (basic),Property,"Property address, seller/builder details, preliminary docs if available",0,Full due diligence happens in later phases
+61,2,3,1,Residence verification (field visit),Verification,"Residence visit report, verifier notes, photos/geo-tag if policy allows",1,"Confirm address, stability, and occupancy"
+62,2,3,2,Office / workplace verification (for salaried),Verification,Office visit report or HR confirmation notes; employment proof re-check,0,Depends on risk tier/policy
+63,2,3,3,Business verification (for self-employed),Verification,Business premises visit report; GST/business proofs; cashflow indicators,0,Case-dependent; common for self-employed
+64,2,3,4,Neighbour / local reference checks,Verification,Reference names + contact notes; neighbour feedback summary,0,Used as fraud-screen in some cases
+65,2,3,5,Property site visit (pre-sanction),Property,Property inspection report; construction stage notes; photos if policy,1,"Validate existence, stage of construction, and basic suitability"
+66,2,3,6,Property mapping / address validation,Property,Map pin/location proof; site sketch; landmark validation notes,0,More common in high-fraud geographies
+67,2,3,7,Builder / seller profile check (basic),Property,Builder/seller details; reputation notes; preliminary checks if applicable,0,Important for under-construction / developer tie-ups
+68,2,3,8,Fraud red-flag screening (field findings),Fraud,Red-flag checklist; discrepancies log; escalation notes,1,Mismatch handling before credit decision
+69,2,3,9,Pre-sanction report (PSR) preparation,Process,PSR document; verifier sign-off; supporting attachments,1,Consolidates verification findings
+70,2,3,10,Policy exception identification (if any),Credit,Exception note; compensating factors; approval authority reference,0,Only if case deviates from policy
+71,2,3,11,Tele-verification / welcome call (pre-sanction),Verification,Call log/record reference; answers captured; discrepancy notes,0,Often used as an additional identity/fraud check
+72,2,3,12,Re-validation of documents (random/sample checks),Fraud,Re-check notes; verification source logs,0,Risk-based / sample-based
+121,3,3,1,Credit appraisal & risk grading,Credit,"Appraisal note, scorecard outputs, FOIR/DTI calculation sheet, policy program mapping",1,Core credit decision document
+122,3,3,2,Loan file creation & document indexing,Process,"File checklist, document index, missing-doc tracker",1,Ensures completeness and auditability
+123,3,3,3,Technical valuation (property inspection by engineer),Property,"Technical valuation report, layout/plan checks, property photos (if policy)",1,Confirms property condition and suitability
+124,3,3,4,Market valuation / price reasonableness check,Property,"Market valuation report, comparable sales, valuation rationale",1,Used for LTV and collateral adequacy
+125,3,3,5,Legal title search & legal opinion,Legal,"Advocate legal report, title chain summary, risk flags, recommended conditions",1,"Checks ownership, title clarity, litigations"
+126,3,3,6,Encumbrance / registry checks (Sub-Registrar / EC),Legal,"Encumbrance Certificate (EC) / search report, registry extracts",1,Confirms no existing charges/claims (as per available records)
+127,3,3,7,KYC/credit discrepancies resolution,Fraud,"Discrepancy log, clarification docs, approval notes",1,Resolve mismatches before sanction
+128,3,3,8,Guarantor / co-applicant evaluation (if required),Credit,"Guarantor KYC, bureau check, income proof, relationship proof",0,Case-dependent: risk policy and program
+129,3,3,9,Final eligibility & sanction amount confirmation,Credit,"Sanction computation sheet, LTV compliance, repayment schedule draft",1,Final validation before sanction letter
+130,3,3,10,Approval authority / delegation of powers (DoP) compliance,Compliance,"DoP matrix reference, approver sign-off, exception approvals if any",1,Ensures correct approving authority
+131,3,3,11,Sanction letter preparation (with conditions precedent),Process,"Sanction letter, CP list, acceptance record",1,CPs must be tracked for disbursement readiness
+132,3,3,12,Negative list / internal delinquency check,Credit,"Internal system check, prior delinquency flags, fraud watchlist results",0,Depends on lender controls; recommended
+133,3,3,13,Insurance requirements finalisation (property/life if applicable),Process,"Insurance requirement note, premium estimate, insurer quote (if needed)",0,Often mandatory at disbursement; captured here for readiness
+134,3,3,14,Documentation gap closure (additional/supporting docs),Process,"Additional documents list, customer submission, verifier confirmation",1,Closes pending docs before moving to disbursement phase
+211,4,3,1,Conditions Precedent (CP) compliance check before disbursement,Compliance,"CP checklist, fulfilment evidence, approver sign-off",1,No disbursement until CPs are met
+212,4,3,2,Loan agreement execution & documentation (signatures/stamping),Legal,"Executed loan agreement, sanction acceptance, KYC confirmations, stamp duty/stamping proof",1,Legal enforceability of contract
+213,4,3,3,Security creation (mortgage/charge) documentation,Legal,"Mortgage deed / MODT / security docs, witness details, annexures",1,Create enforceable security interest
+214,4,3,4,Disbursement instruction & payee validation,Process,"Customer request, seller/builder details, bank account proof, maker-checker log",1,Reduce wrong-payee and fraud risk
+215,4,3,5,Disbursement mode control (direct to party / tranche-based),Process,"Disbursement schedule, builder demand letter (if construction), tranche tracker",1,Ensures proper allocation of funds
+216,4,3,6,Property insurance / life insurance activation (as applicable),Process,"Policy copy, premium receipt, beneficiary details, assignment if required",0,Often mandatory; depends on lender program
+217,4,3,7,CERSAI registration / charge filing (secured interest),Registry,"CERSAI acknowledgement/reference, filing proof, charge details",1,Critical for secured enforcement and priority
+218,4,3,8,Final property documents collection & safe custody entry,Process,"Original documents receipt list, safe custody register entry, vault reference",1,Controls collateral documentation
+219,4,3,9,Standing instructions / NACH / ECS setup for EMI,Servicing,"NACH/ECS mandate, bank confirmation, repayment schedule shared",1,Ensures repayment mechanism in place
+220,4,3,10,Post-disbursement welcome communication & terms confirmation,Servicing,"Welcome letter/email/SMS, key terms summary, grievance contacts",0,Improves transparency and reduces disputes
+221,4,3,11,Construction-stage monitoring setup (for under-construction loans),Monitoring,"Inspection plan, tranche release rules, monitoring checklist",0,Only for construction-linked disbursements
+222,4,3,12,Record updates in core systems (loan account creation),Process,"Loan account number, system screenshots/logs, GL postings verification",1,Accounting + audit trail
+323,5,3,1,EMI monitoring & bounce tracking,Monitoring,"Repayment dashboard, bounce/return log, overdue ageing report",1,Core ongoing account monitoring
+324,5,3,2,End-use / fund utilisation verification (where applicable),Monitoring,"Utilisation proof (builder receipts/invoices), inspection notes, tranche justification",0,More relevant for construction-linked disbursements
+325,5,3,3,Construction progress verification (for tranche loans),Monitoring,"Site visit report, progress photos (if policy), engineer certificate",0,Triggers next tranche release
+326,5,3,4,Physical visits / follow-up calls (risk-based),Monitoring,"Visit/call logs, outcomes, customer updates",0,Risk-based periodic checks
+327,5,3,5,No diversion of funds / anomaly detection,Fraud,"Transaction monitoring notes, red-flag alerts, investigation notes",0,Identify misuse or suspicious patterns
+328,5,3,6,Early Warning Signals (EWS) monitoring,Monitoring,"EWS rules list, alert reports (salary stop, repeated bounces, bureau downgrades)",1,Early detection prevents NPA
+329,5,3,7,Periodic credit bureau refresh (where policy allows),Credit,"Refresh bureau report, new obligations, score movement",0,Policy-driven / consent-dependent
+330,5,3,8,Insurance renewal / policy continuity checks,Process,"Renewal receipts, policy status, lapse alerts",0,Reduces collateral risk; lender policies vary
+331,5,3,9,"Customer communication & servicing (statements, requests)",Servicing,"Statements sent, service request logs, resolution notes",1,Ongoing customer experience + compliance
+332,5,3,10,Account review & monitoring report preparation,Process,"Periodic review note, monitoring report, exceptions/escalations",0,Used in audits and portfolio reviews
+333,5,3,11,Hardship identification & early forbearance offer,Servicing,"Hardship assessment, forbearance offer/decision log",0,Before delinquency escalates
+334,5,3,12,Portfolio controls (sampling / audit checks),Compliance,"QC checklist, audit findings, corrective actions",0,Internal control function
+521,6,3,1,Delinquency identification & DPD classification,Collections,"DPD ageing report, repayment history, system flags",1,Trigger point for collections workflow
+522,6,3,2,"Soft collections (calls, reminders, digital nudges)",Collections,"Call logs, SMS/email records, payment promise notes",1,Primary recovery channel in early delinquency
+523,6,3,3,Field collections / follow-up visit (risk-based),Collections,"Visit report, customer interaction notes, payment intent outcome",0,Used if soft collections ineffective
+524,6,3,4,Late fee / penal interest application (as per policy),Compliance,"System calculation, customer notification, policy reference",0,Must align with RBI conduct norms
+525,6,3,5,Hardship assessment & restructuring / forbearance decision,Servicing,"Hardship assessment, restructuring terms, approval notes",0,Before legal escalation where feasible
+526,6,3,6,NPA classification (90+ DPD) & provisioning trigger,Compliance,"NPA tagging record, provisioning calculation, policy reference",1,Regulatory classification threshold
+527,6,3,7,Legal notice issuance (pre-enforcement),Legal,"Demand notice, acknowledgement proof, advocate letter",1,Formal escalation step
+528,6,3,8,SARFAESI action initiation (secured enforcement),Legal,"SARFAESI notice, possession notice, enforcement timeline",1,Key Indian secured recovery mechanism
+529,6,3,9,Asset possession & valuation (if enforced),Legal,"Possession memo, valuation report, inventory list",0,Depends on borrower response and asset status
+530,6,3,10,Auction / sale process (as applicable),Legal,"Auction notice, bids received, sale confirmation, proceeds allocation",0,As per SARFAESI / policy
+531,6,3,11,One-Time Settlement (OTS) / negotiated settlement,Recovery,"OTS proposal, approval notes, settlement receipt",0,Alternative to auction/legal completion
+532,6,3,12,Recovery proceeds appropriation & accounting,Process,"Recovery allocation sheet, GL entries, customer intimation",1,Ensure correct accounting treatment
+533,6,3,13,Write-off / technical write-off (if applicable),Compliance,"Write-off approval, policy reference, accounting entries",0,After recovery exhaustion
+534,6,3,14,Account closure & security release (post recovery),Legal,"No-dues certificate, charge satisfaction, document return, CERSAI closure",1,Final lifecycle closure step
+535,6,3,15,Post-recovery reporting & regulatory disclosures,Compliance,"MIS reports, regulatory returns, audit trail",1,Required for audits and regulators
+613,1,1,1,Customer identification & verification (KYC),KYC/AML,"Valid ID, proof of address; verification record",1,Baseline onboarding controls
+614,1,1,2,AML / sanctions screening,KYC/AML,Screening evidence / logs,1,AML controls
+615,1,1,3,Affordability assessment (income + expenses + obligations),Credit,"Income proofs, expense estimate, obligation assessment, affordability worksheet",1,Key consumer protection principle in mortgage lending
+616,1,1,4,Creditworthiness / credit history checks (where applicable),Credit,Credit history evidence / registry query results (country-specific),1,EU-wide concept; implementation differs by country
+617,1,1,5,Pre-contractual disclosures & information pack,Compliance,"Disclosure documents delivered (e.g., ESIS-like pack), acknowledgement",1,Transparent customer information
+618,1,1,6,Customer consent for data processing (GDPR basis),Compliance,"Consent record or lawful basis record, privacy notice delivery",1,GDPR-related processing documentation
+619,1,2,1,Identity & address verification (KYC),KYC/AML,"Pièce d’identité, justificatif de domicile, verification record",1,Standard onboarding in France
+620,1,2,2,Income documentation (payslips / tax / bank statements),Income,"Bulletins de salaire, avis d’imposition, relevés bancaires",1,Used for affordability and stability checks
+621,1,2,3,Debt/obligations assessment and DSTI estimate,Credit,Loan obligations summary + affordability worksheet,1,Focus on ability-to-pay
+622,1,2,4,Credit incident / payment incident checks (where applicable),Credit,Registry/incident check evidence (France-specific registers if used),0,Varies by institution and process
+623,1,2,5,Customer information & disclosure acknowledgement,Compliance,Disclosure pack + acknowledgement,1,Mortgage transparency requirements
+624,1,2,6,Data privacy notice & consent/lawful basis logging,Compliance,CNIL/GDPR privacy notice + consent/lawful basis record,1,Operational GDPR compliance
+626,1,1,2,AML / sanctions / PEP screening,KYC/AML,Screening evidence/logs,1,AML controls
+628,1,1,4,Creditworthiness assessment (history/registries where applicable),Credit,Credit history evidence / registry query outputs,1,Country-specific implementation
+629,1,1,5,Pre-contractual information pack (ESIS/standard disclosures),Compliance,Disclosure pack + acknowledgement timestamp,1,MCD transparency requirement
+630,1,1,6,Data processing basis logged (GDPR) + privacy notice delivered,Compliance,Privacy notice delivery + lawful basis/consent log,1,Operational GDPR hygiene
+643,1,2,1,KYC (ID + address) + AML screening,KYC/AML,"Pièce d’identité, justificatif domicile, screening record",1,Standard onboarding
+644,1,2,2,Income proof & stability (payslips/tax/bank statements),Income,"Bulletins de salaire, avis d’imposition, relevés bancaires",1,Used for affordability and stability
+645,1,2,3,Debt ratio (DSTI) estimate & rule check,Credit,DSTI worksheet + obligations summary,1,France: HCSF framework (DSTI cap / maturity cap)
+646,1,2,4,Insurance approach captured (borrower insurance intent),Process,"Insurance quote/intent note, exclusions discussion log",0,Common in mortgage journey
+647,1,2,5,Broker channel disclosure (if through intermediary),Compliance,Intermediary info + fees disclosure (if applicable),0,Broker-heavy distribution
+648,1,2,6,Usury cap check (taux d’usure compatibility),Compliance,APR/cost breakdown vs usury threshold for period,1,France: legal max rate cap (incl. costs)
+661,2,1,1,Document verification & consistency checks,Fraud,Verification logs; mismatch record; follow-up notes,1,Fraud prevention
+662,2,1,2,Source-of-funds / source-of-income reasonableness,KYC/AML,Income narrative + supporting documents,1,Risk-based checks
+663,2,1,3,Property information capture (basic) & eligibility gating,Property,"Property details, preliminary docs, eligibility checklist",1,Before full due diligence
+664,2,1,4,"Operational risk checks (identity, impersonation, doc fraud)",Fraud,Risk flags + escalation notes,1,Bank policy controls
+681,2,2,1,Completeness check of borrower file (dossier),Process,Document checklist; missing-doc tracker,1,Operational “dossier” discipline
+682,2,2,2,Affordability stress check (rate/expense sensitivity),Credit,Stress scenario worksheet; decision notes,1,Prudent underwriting practice
+683,2,2,3,Broker file validation (if broker channel),Process,Broker pack; validation checklist; fee transparency,0,Common channel in France
+684,2,2,4,Anti-fraud controls (identity/doc anomalies),Fraud,Red-flag list; verification record; escalation ticket,1,Fraud prevention
+705,3,1,1,Formal creditworthiness decision (ability-to-repay),Credit,Decision memo; affordability worksheet; obligations summary,1,Core MCD obligation
+706,3,1,2,Property valuation (independent or policy-compliant),Property,Valuation report + methodology note,1,MCD valuation principle
+707,3,1,3,APR / total cost calculation validated,Compliance,APR computation sheet; fees list,1,Consumer transparency + pricing discipline
+708,3,1,4,Decision governance (approver authority + audit trail),Compliance,Approval log; delegation/authority record,1,EBA governance expectations
+709,3,1,5,"Offer documentation prepared (terms, conditions, disclosures)",Process,Offer pack; key terms summary; acknowledgement workflow,1,Prepares for contracting
+735,3,2,1,HCSF compliance check (DSTI + maturity),Compliance,DSTI worksheet + maturity; exception log if any,1,Macroprudential compliance
+736,3,2,2,Property valuation (policy compliant),Property,Valuation report,1,Collateral adequacy
+737,3,2,3,Security choice: guarantee (caution) vs mortgage charge,Legal,Security selection note; guarantor/guarantee docs OR mortgage deed path,1,France uses guarantee frequently; mortgage via notary possible
+738,3,2,4,Usury cap (taux d’usure) final check on full cost,Compliance,APR/cost vs usury threshold snapshot,1,Legal cap must not be exceeded
+739,3,2,5,Offer pack prepared (offre de prêt) incl. mandatory information,Process,Offer pack; acceptance workflow prepared,1,Formal offer stage
+740,3,2,6,Mandatory reflection period controls prepared (10 days),Compliance,Offer sent date; acceptance earliest date controls,1,Borrower protection timing rule
+772,4,1,1,Contract execution & record retention,Legal,Signed contract; storage/audit record,1,Enforceability + audit
+773,4,1,2,Security registration/perfection (country registry),Registry,Registry filing proof / notary acts (country-specific),1,Perfection of lender rights
+774,4,1,3,Disbursement controls & payee validation,Process,Payee validation; maker-checker controls; disbursement instruction,1,Operational risk control
+775,4,1,4,Insurance activation (as required by lender/program),Process,Insurance policy and premium record,0,Common requirement
+846,4,2,1,Offer acceptance after reflection period (>=10 days),Compliance,Accepted offer date vs received date proof,1,Cannot accept before the allowed date
+847,4,2,2,Notary coordination for purchase deed and fund release,Process,"Notary appointment, deed schedule, funds call",1,France: notary central in property transfer
+848,4,2,3,Security implementation: guarantee/caution or mortgage registration,Legal,Guarantee certificate OR notarial mortgage filing proof,1,Security must be in place
+849,4,2,4,Final disbursement to notary/seller and accounting posting,Process,Funds transfer proof; ledger postings,1,Controlled disbursement
+850,4,2,5,Borrower insurance effective (date aligned with disbursement),Process,Insurance effective date + policy record,0,Commonly required
+891,5,1,1,Repayment monitoring + early warning indicators,Monitoring,Servicing dashboard; EWS triggers; action log,1,EBA: prevent performing loans turning non-performing
+892,5,1,2,"Customer servicing & conduct controls (complaints, support)",Servicing,Requests log; complaint handling log,1,Conduct expectations
+893,5,1,3,Periodic portfolio reviews (risk + concentration),Monitoring,Portfolio review note; risk reports,0,Bank risk management
+937,5,2,1,EMI monitoring & incident detection,Monitoring,Payment incident log; arrears dashboard,1,Servicing discipline
+938,5,2,2,Early engagement / hardship handling (forbearance options),Servicing,Hardship assessment; forbearance decision record,0,Before default escalation
+939,5,2,3,Insurance continuity checks (if lender requires),Process,Policy status; renewal record,0,Risk control
+986,6,1,1,Arrears classification and collections workflow,Collections,DPD/arrears report; workflow actions log,1,Structured collections
+987,6,1,2,Forbearance assessment before enforcement,Servicing,Forbearance assessment + decision log,0,Consumer protection oriented
+988,6,1,3,Legal enforcement (country court/secured process),Legal,Legal file; notices; court filings (country-specific),0,Varies widely by member state
+989,6,1,4,Closure / release of security post-recovery,Legal,Release docs; registry updates,1,Clean closure
+1040,6,2,1,Arrears detection + soft collections,Collections,Arrears dashboard; call/email logs; payment promises,1,Early collections
+1041,6,2,2,Rescheduling/forbearance decision (if eligible),Servicing,Decision note; revised schedule,0,Before legal
+1042,6,2,3,Legal escalation (notices/court as applicable),Legal,Notice file; legal counsel notes; filings if any,0,Depends on security type and case
+1043,6,2,4,Security enforcement / recovery proceeds handling,Recovery,Recovery allocation sheet; settlement record,0,Outcome stage
+1044,6,2,5,Closure + security release (mainlevée / guarantee closure),Legal,Release document; registry update if mortgage; closure record,1,Final closure hygiene
+1155,1,2,1,KYC identity + address verification + AML/PEP screening,KYC/AML,"Pièce d’identité / titre de séjour, justificatif domicile, screening logs",1,Foundational borrower identity and AML controls
+1156,1,2,2,"Household composition capture (co-borrower, dependents)",Underwriting,Household declaration; co-borrower details,1,France underwriting is typically household-based
+1157,1,2,3,Marital property regime (régime matrimonial) recorded,Legal,Marriage regime evidence (if applicable); legal note,0,Can impact enforceability and ownership
+1158,1,2,4,Income proof & stability (CDI/CDD/freelance) validated,Income,"3 bulletins de salaire, avis d’imposition, employment status proof",1,Used for affordability and stability assessment
+1159,1,2,5,Bank statements behaviour review (3–6 months),Credit,Relevés bancaires (3–6 months) + analyst notes,1,Detect payment stress patterns
+1160,1,2,6,Usury cap compatibility check (taux d’usure),Compliance,APR/cost breakdown vs applicable usury threshold snapshot,1,Legal max APR/cost must not be exceeded
+1161,2,2,1,HCSF DSTI check (≤ 35%),Compliance,DSTI worksheet incl. insurance + obligations; exception log if any,1,Macroprudential constraint (France)
+1162,2,2,2,"HCSF maturity check (≤ 25 years, with defined exceptions)",Compliance,Amortization schedule; maturity rule check; exception basis,1,France: maturity caps and derogations exist
+1163,2,2,3,Stress-test repayment capacity (rate / expense sensitivity),Credit,Stress scenario worksheet + decision note,1,Prudence against rate movements
+1164,2,2,4,Employment stability scoring (CDI/CDD/freelance continuity),Underwriting,Employment history summary; stability score notes,1,Key underwriting input
+1165,2,2,5,Banque de France incident file checks (FICP/FCC flags),Credit,FICP/FCC check evidence + analyst interpretation,0,Banks may consult incident indicators depending on process
+1166,3,2,1,Loan committee / delegated authority approval logged,Governance,Approval memo; delegation/authority log; audit trail,1,Decision governance
+1167,3,2,2,Offre de prêt prepared (regulated offer pack),Compliance,Offer pack; disclosures; APR and fees breakdown,1,Offer documentation is tightly regulated
+1168,3,2,3,10-day reflection period control (délai de réflexion),Compliance,Offer receipt date; acceptance earliest-date control,1,Borrower cannot accept before 10 days
+1169,3,2,4,Property title / encumbrance checks (notary/legal path),Legal,Title verification summary; encumbrance notes,1,Legal clearance before contracting
+1170,3,2,5,Urban planning / zoning compliance checks,Legal,Urban planning extracts / compliance notes,0,Depends on property and lender policy
+1171,3,2,6,"Mandatory diagnostics captured (e.g., DPE energy)",Property,Diagnostics documents; DPE reference,0,Often required in the transaction file
+1172,4,2,1,Notary coordination: deed signing + funds call schedule,Process,Notary appointment; deed schedule; funds call/settlement note,1,Notaire is central actor
+1173,4,2,2,Security choice recorded (guarantee/caution vs mortgage charge),Legal,Security selection note; guarantee certificate OR mortgage deed path,1,"France often uses guarantees (e.g., Crédit Logement)"
+1174,4,2,3,Lien registration/perfection completed (registry/notary),Registry,Registration proof / notarial filing proof,1,Ensures enforceable collateral
+1175,4,2,4,Disbursement execution controlled (release to notary/seller),Process,Transfer proof; ledger postings; maker-checker controls,1,Funds release controlled
+1176,4,2,5,Borrower insurance effective (assurance emprunteur) aligned,Servicing,Insurance policy record; effective date alignment,0,Often required by lender
+1177,5,2,1,Payment regularity monitoring + early warning triggers,Monitoring,Servicing dashboard; EWS triggers; action log,1,Early hardship detection encouraged
+1178,5,2,2,Insurance validity monitoring (borrower + property),Servicing,Insurance status; renewal record,0,Insurance compliance over time
+1179,5,2,3,"Life event tracking (job loss, divorce) for risk review",Monitoring,Customer contact logs; event flags; review note,0,Supportive servicing reduces defaults
+1180,5,2,4,Restructuring preference (pre-contentious) documented,Collections,Forbearance/restructuring assessment notes,0,Preference for restructure before enforcement
+1181,6,2,1,Delinquency staging (30/60-90/90+ DPD) recorded,Collections,DPD staging logic; arrears reports,1,Operational staging into pre-contentious/contentious
+1182,6,2,2,Formal notice (mise en demeure) issued & logged,Legal,Notice copy; delivery proof; timeline log,1,Formal step before legal escalation
+1183,6,2,3,Borrower mediation / support rights tracked,Servicing,Mediation/contact log; hardship assessment record,0,Consumer protection doctrine
+1184,6,2,4,Banque de France incident reporting considerations (FICP etc.),Compliance,Incident report log; reference notes,0,Depending on incident type and status
+1185,6,2,5,Judicial dependency marker (court process required for enforcement),Legal,Legal counsel notes; court filing status; case id if any,0,Enforcement typically judicial and slower
+1186,6,2,6,Bailiff (huissier/commissaire de justice) action tracking,Legal,Bailiff instruction; action logs,0,Key actor in enforcement process
+1187,6,2,7,Seasonal enforcement friction marker (trêve hivernale),Legal,Flag if eviction steps impacted by winter truce window,0,Eviction restrictions exist during trêve hivernale
+1188,6,2,8,Resolution path captured (restructure/grace/settlement/foreclosure),Recovery,Outcome + allocation sheet; closure reason,1,Closure requires reason and traceability
+1189,6,2,9,Security release / closure hygiene (mainlevée / guarantee closure),Legal,Release docs; registry update if mortgage; closure record,1,Final closure and release

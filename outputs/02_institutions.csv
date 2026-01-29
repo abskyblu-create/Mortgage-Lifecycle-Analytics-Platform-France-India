@@ -1,0 +1,29 @@
+institution_id,institution_name,institution_type,home_jurisdiction
+27,Wise Europe SA/NV,Payments Fintech,Belgium
+81,DLR Kredit,Mortgage Credit Institution,Denmark
+80,Jyske Realkredit,Mortgage Credit Institution,Denmark
+79,Nordea Kredit,Mortgage Credit Institution,Denmark
+77,Nykredit Realkredit,Mortgage Credit Institution,Denmark
+78,Realkredit Danmark,Mortgage Credit Institution,Denmark
+2,Crédit Agricole,Cooperative Bank,France
+3,Groupe BPCE,Cooperative Bank,France
+76,CAFPI,Mortgage Broker,France
+75,Crédit Logement,Mortgage Guarantor,France
+30,Qonto (Olinda SAS),Payments Fintech,France
+5,La Banque Postale,Savings Bank,France
+1,BNP Paribas,Universal Bank,France
+4,Société Générale,Universal Bank,France
+24,N26 Bank GmbH,Neobank,Germany
+71,Bajaj Housing Finance Ltd,NBFC/HFC,India
+64,LIC Housing Finance Ltd,NBFC/HFC,India
+66,PNB Housing Finance Ltd,NBFC/HFC,India
+35,Airtel Payments Bank Limited,Payments Bank,India
+36,India Post Payments Bank (IPPB),Payments Bank,India
+37,Paytm Payments Bank,Payments Bank,India
+63,Razorpay,Payments Fintech,India
+9,Axis Bank,Universal Bank,India
+7,HDFC Bank,Universal Bank,India
+8,ICICI Bank,Universal Bank,India
+10,Kotak Mahindra Bank,Universal Bank,India
+6,State Bank of India (SBI),Universal Bank,India
+21,Revolut Bank UAB,Neobank,Lithuania

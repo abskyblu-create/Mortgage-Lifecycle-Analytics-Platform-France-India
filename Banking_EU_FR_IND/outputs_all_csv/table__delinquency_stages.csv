@@ -1,0 +1,11 @@
+stage_id,name,description
+1,FR_Current,"0 DPD, performing"
+2,FR_1_30_DPD,1–30 days past due: early delinquency / incident
+3,FR_31_60_DPD,"31–60 DPD: escalation, payment plan options"
+4,FR_61_90_DPD,61–90 DPD: pre-contentious zone (précontentieux)
+5,FR_90p_DPD_Contentious,"90+ DPD: contentious / legal track likely, judicial dependency"
+6,IN_Current,"0 DPD, standard/performance"
+7,IN_SMA_0,1–30 DPD: Special Mention Account SMA-0
+8,IN_SMA_1,31–60 DPD: Special Mention Account SMA-1
+9,IN_SMA_2,61–90 DPD: Special Mention Account SMA-2
+10,IN_NPA,90+ DPD: Non-Performing Asset (NPA) classification trigger

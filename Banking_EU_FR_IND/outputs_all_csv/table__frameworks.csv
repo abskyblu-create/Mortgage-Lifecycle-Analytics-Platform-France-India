@@ -1,0 +1,8 @@
+framework_id,name,instrument_type,topic,summary
+1,Basel III,GLOBAL_STANDARD,CAPITAL,Global capital and liquidity standards for banks
+2,CRR / CRD,EU_REGULATION,CAPITAL,EU prudential capital and risk framework
+3,Mortgage Credit Directive (MCD),EU_DIRECTIVE,MORTGAGE,"EU rules on mortgage lending, disclosures, and consumer protection"
+4,GDPR,EU_REGULATION,DATA_PRIVACY,EU data protection and privacy regulation
+5,RBI Housing Finance Guidelines,NATIONAL_LAW,MORTGAGE,RBI rules governing housing loans and underwriting
+6,SARFAESI Act,NATIONAL_LAW,RECOVERY,Indian law for enforcement of secured assets
+7,Insolvency and Bankruptcy Code (IBC),NATIONAL_LAW,RESOLUTION,Framework for insolvency and creditor recovery

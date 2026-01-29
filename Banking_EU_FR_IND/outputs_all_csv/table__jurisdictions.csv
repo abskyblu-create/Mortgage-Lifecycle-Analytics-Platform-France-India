@@ -1,0 +1,8 @@
+jurisdiction_id,name,type,parent_jurisdiction_id,iso_code,currency_code,notes
+1,EU,REGION,,,,EU-level baseline rules & regulators
+2,France,COUNTRY,1.0,FR,EUR,EU member state in focus
+3,India,COUNTRY,,IN,INR,Non-EU comparison country
+19,Lithuania,COUNTRY,1.0,LT,EUR,EU member state (home of Revolut Bank UAB)
+23,Germany,COUNTRY,1.0,DE,EUR,EU member state; home of N26 Bank GmbH
+26,Belgium,COUNTRY,1.0,BE,EUR,EU member state; home of Wise Europe SA/NV
+36,Denmark,COUNTRY,1.0,DK,DKK,EU member state; specialised mortgage credit institutions are a core part of housing finance

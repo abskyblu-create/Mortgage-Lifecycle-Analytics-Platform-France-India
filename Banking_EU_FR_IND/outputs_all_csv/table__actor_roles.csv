@@ -1,0 +1,6 @@
+role_id,role_name,description
+1,Owner,Primary owner of the step/control
+2,Validator,Reviews/validates inputs and documents
+3,Executor,Executes operational/legal action
+4,Oversight,Supervisory/oversight body
+5,Intermediary,Brings business / collects documents / assists

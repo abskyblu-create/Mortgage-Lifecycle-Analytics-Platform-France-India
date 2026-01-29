@@ -1,0 +1,10 @@
+regulator_id,name,jurisdiction_id,level,scope,notes
+1,European Central Bank (SSM),1,EU,Prudential supervision of significant banks,Single Supervisory Mechanism
+2,European Banking Authority (EBA),1,EU,Banking regulation and technical standards,Issues RTS/ITS and supervisory guidelines
+3,Single Resolution Board (SRB),1,EU,Bank resolution,Handles resolution of failing banks
+4,ACPR,2,NATIONAL,Prudential supervision and consumer conduct,Supervises banks and insurers
+5,Banque de France,2,NATIONAL,Central banking and credit oversight,Hosts credit registers and macro oversight
+6,CNIL,2,NATIONAL,Data protection and privacy,French GDPR enforcement authority
+7,Reserve Bank of India (RBI),3,NATIONAL,Banking and NBFC regulation,Primary banking regulator
+8,National Housing Bank (NHB),3,NATIONAL,Housing finance supervision,Regulates housing finance companies
+9,CERSAI,3,NATIONAL,Security interest registry,Mortgage and collateral registration
